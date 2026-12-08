@@ -1,0 +1,4 @@
+soporte/config.php
+soporte/adjuntos/*
+!soporte/adjuntos/.htaccess
+!soporte/adjuntos/index.php
